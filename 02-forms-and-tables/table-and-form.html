@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table and Form</title>
+</head>
+<body>
+  <h1 style="text-align:center">IPL Team</h1>
+
+  <table border="1" style="margin:auto">
+    <tr>
+      <th>Name</th>
+      <th>Hobby</th>
+    </tr>
+    <tr>
+      <td>Joe</td>
+      <td>Dancing</td>
+    </tr>
+    <tr>
+      <td>Black</td>
+      <td>Writing</td>
+    </tr>
+  </table>
+
+  <h2>Registration</h2>
+  <form action="#" method="post">
+    <table>
+      <tr>
+        <td><label for="name">Name</label></td>
+        <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+      </tr>
+      <tr>
+        <td><label for="age">Age</label></td>
+        <td><input type="number" id="age" name="age" min="1" max="100"></td>
+      </tr>
+      <tr>
+        <td><label for="dept">Department</label></td>
+        <td>
+          <select id="dept" name="dept">
+            <option>Python Programming</option>
+            <option>SQL</option>
+            <option>GitHub</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Gender</td>
+        <td>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Hobbies</td>
+        <td>
+          <input type="checkbox" id="music" name="hobby" value="music">
+          <label for="music">Music</label>
+          <input type="checkbox" id="reading" name="hobby" value="reading">
+          <label for="reading">Reading</label>
+        </td>
+      </tr>
+      <tr>
+        <td><input type="submit" value="Submit"></td>
+        <td><input type="reset" value="Reset"></td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
