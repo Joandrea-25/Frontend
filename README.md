@@ -2,25 +2,18 @@
 A hands-on record of my frontend development learning, from HTML basics to JavaScript and React, one project at a time
 # Frontend Learning
 
-This repository documents my journey of learning frontend web development.
-It contains my practice code, exercises, and small projects, organized by topic
-so that my progress is easy to follow.
+My hands-on journey learning frontend web development, organized by topic.
 
-## What's Inside
-- **01-HTML-Basics**: structure of a web page, text, images, links
-- **02-Tables-and-Forms**: tables, inputs, placeholders, dropdowns
-- **03-CSS**: styling, layout (coming soon)
-- **04-JavaScript**: interactivity (coming soon)
+## 01 - Event Web Page
+A basic event page built to learn the core HTML tags: `html`, `head`, `body`,
+headings `h1`-`h6`, paragraphs `p`, images `img`, links `a` and `iframe`.
 
-## What I Have Learned So Far
-- Basic HTML page structure (`<!DOCTYPE html>`, `<head>`, `<body>`)
-- Images, links, and text formatting
-- Creating tables and forms with different input types
+## 02 - Forms and Tables
+Data tables (`table`, `tr`, `th`, `td`) and input forms with text, number,
+radio and checkbox inputs, placeholders, labels, dropdowns and buttons.
 
-## Tools Used
-- VS Code
-- Git and GitHub
-- Google Chrome
+## Tools
+VS Code · Git & GitHub · Google Chrome
 
-## Goal
-To build a strong frontend foundation and move on to React and full-stack development.
+## Next
+CSS styling, Flexbox layout, then JavaScript.
